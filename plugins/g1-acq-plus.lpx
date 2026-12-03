@@ -1,5 +1,5 @@
-#!name=G1 ACQ Plus v9.7.0 (土区三折 30TB 新SKU & 5x 20TB & TXT日志导出)
-#!desc=v9.7.0：已替换最新土区～三折～ 30TB 存活 SKU（Google One App: com.google.one.30tb.m / Google App: com.google.GoogleMobile.30tb.m，默认根据客户端自动适配），保留土区 Ultra 20TB (g1.ios.20tb.m) 老定价档；内置本地可视化切换面板与实时抓包日志导出 (https://one.google.com/g1-sku-report)。
+#!name=G1 ACQ v7.16.0 (SKU 管理)
+#!desc=v7.16.0：同步自 crhywun/g1-acq。内置五套模板：1 元 Pro · 月付源核对（g1.ios.2tb.ai.m / g1.ios.ai.2tb.m.ip_3mo_75p.acq → com.google.gemini.2tb.ai.m.3month_ip_99p）、土区 20TB（g1.ios.20tb.m.v2 → com.google.one.20tb.m）、土区 30TB（g1.ios.30tb.ai.pro.m → com.google.one.30tb.m）、Ultra 20TB/30TB 三个月 75p（2.5折）、2TB/Pro 12个月 90p（一折）；默认启用 20TB/30TB 75p 与 2TB 12个月 90p。支持本地可视化管理、手动映射、原始 SKU 采集与 JSON 导出（https://one.google.com/g1-sku-report）。
 #!system=iOS
 
 [Rule]
@@ -7,8 +7,8 @@
 AND,((PROTOCOL,UDP),(DEST-PORT,443)),REJECT
 
 [Script]
-http-response ^https:\/\/one\.google\.com\/ script-path=https://raw.githubusercontent.com/Dgkncn/g1-acq-plus/main/g1-acq.js, requires-body=true, tag=g1-acq
-http-request ^https:\/\/one\.google\.com\/g1-sku-report\/?(?:\?.*)?$ script-path=https://raw.githubusercontent.com/Dgkncn/g1-acq-plus/main/g1-sku-report.js, requires-body=true, tag=g1-sku-report
+http-response ^https:\/\/one\.google\.com\/ script-path=https://gitlab.com/crhywun/g1-acq/-/raw/v7.16.0/g1-acq-discount.js, requires-body=true, tag=g1-acq
+http-request ^https:\/\/one\.google\.com\/g1-sku-report\/?(?:\?.*)?$ script-path=https://gitlab.com/crhywun/g1-acq/-/raw/v7.16.0/g1-sku-report-discount.js, requires-body=true, tag=g1-sku-report
 
 [MitM]
 hostname = one.google.com
