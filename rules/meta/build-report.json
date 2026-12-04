@@ -26,6 +26,16 @@
       "final_count": 676,
       "deduplicated": 5
     },
+    "X": {
+      "raw_count": 72,
+      "final_count": 48,
+      "deduplicated": 24
+    },
+    "YouTube": {
+      "raw_count": 178,
+      "final_count": 177,
+      "deduplicated": 1
+    },
     "AI": {
       "raw_count": 223,
       "final_count": 223,
@@ -74,6 +84,10 @@
     "geosite/openai": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/openai.list",
     "geosite/meta": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/meta.list",
     "geoip/facebook": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/facebook.list",
+    "geosite/x": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/x.list",
+    "geosite/twitter": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/twitter.list",
+    "geoip/twitter": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/twitter.list",
+    "geosite/youtube": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/youtube.list",
     "geosite/category-ai-!cn": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ai-!cn.list",
     "geosite/google": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/google.list",
     "geosite/apple-cn": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple-cn.list",
@@ -89,6 +103,7 @@
   "upstream_sha256": {
     "geoip/facebook": "447943e1c0c91c4e9def549e21d262f3d1345ce5780a351cc079ca58471dd956",
     "geoip/telegram": "b0a0a5a4280f2c713a26bf1763317be5aefeda02e4e78dab7c2efbda02663181",
+    "geoip/twitter": "13a7b4a699cc3f054eab729038298fefd832c2659cadba58aba16d48e6e4b184",
     "geosite/anthropic": "31ef22b857da25cdfb4080bde74a485fed52eccc6fc14311193f811945938d78",
     "geosite/apple": "6a298a49dabbaa4390ae5212cb5297b4bb9dcf76b185ccb0d2919fdf4f41b2dc",
     "geosite/apple-cn": "2a6e5b0f49bd6852ae302959b96133f51833cde4bf61cc2ad12053a09087c859",
@@ -103,6 +118,9 @@
     "geosite/openai": "8a4f1b16302f882117d3c106d2ac21f108acbd4714dd7373d403745c0f338aa8",
     "geosite/paypal": "ceff7120641d50e10bb1dafa2578459db50a7511d28df1176322a9730c1ccda2",
     "geosite/telegram": "2448b2699519cd258b10232fcacd01e89b7db04c8ce7fc860a4962518370a329",
-    "geosite/xai": "a2f0b854f780d17cbfde418f39e49e9770203aaa65bb3ee49691a4e98407c444"
+    "geosite/twitter": "7bc17d19d2fa089b36993e56275eb0eb7355963f3e90a711364086442fd369c0",
+    "geosite/x": "95b3061e568e7697effde9c169f273b0ece81205f2b2af8828463e1d68b3a5b4",
+    "geosite/xai": "a2f0b854f780d17cbfde418f39e49e9770203aaa65bb3ee49691a4e98407c444",
+    "geosite/youtube": "e95f241fa4357918fc1066390c352aad750b571ddea15e3421d30c84e947ac10"
   }
 }

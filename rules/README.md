@@ -11,6 +11,8 @@
 | `rules/Grok.list` | xAI Grok | `geosite/xai` |
 | `rules/OpenAI.list` | OpenAI / ChatGPT | `geosite/openai` |
 | `rules/Meta.list` | Meta 全系（Meta AI、Muse AI、Instagram、Facebook、Threads、WhatsApp、Oculus 等） | `geosite/meta` + `geoip/facebook` |
+| `rules/X.list` | X / Twitter 域名与 IP 段 | `geosite/x` + `geosite/twitter` + `geoip/twitter` |
+| `rules/YouTube.list` | YouTube 服务 | `geosite/youtube` |
 | `rules/AI.list` | 通用海外 AI 服务 | `geosite/category-ai-!cn` |
 | `rules/Google.list` | Google 服务 | `geosite/google` |
 | `rules/AppleCN.list` | Apple 国内直连 / CDN 服务 | `geosite/apple-cn` + `geosite/apple@cn` |
@@ -33,6 +35,8 @@ https://raw.githubusercontent.com/<USER>/<REPO>/main/rules/Claude.list, policy=P
 https://raw.githubusercontent.com/<USER>/<REPO>/main/rules/Grok.list, policy=PROXY, tag=Grok, enabled=true
 https://raw.githubusercontent.com/<USER>/<REPO>/main/rules/OpenAI.list, policy=PROXY, tag=OpenAI, enabled=true
 https://raw.githubusercontent.com/<USER>/<REPO>/main/rules/Meta.list, policy=PROXY, tag=Meta, enabled=true
+https://raw.githubusercontent.com/<USER>/<REPO>/main/rules/X.list, policy=PROXY, tag=X, enabled=true
+https://raw.githubusercontent.com/<USER>/<REPO>/main/rules/YouTube.list, policy=PROXY, tag=YouTube, enabled=true
 https://raw.githubusercontent.com/<USER>/<REPO>/main/rules/AI.list, policy=PROXY, tag=AI, enabled=true
 https://raw.githubusercontent.com/<USER>/<REPO>/main/rules/Google.list, policy=PROXY, tag=Google, enabled=true
 https://raw.githubusercontent.com/<USER>/<REPO>/main/rules/Telegram.list, policy=PROXY, tag=Telegram, enabled=true

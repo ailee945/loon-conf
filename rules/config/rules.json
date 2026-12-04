@@ -30,6 +30,17 @@
       ]
     },
     {
+      "name": "X",
+      "geosite": ["x", "twitter"],
+      "geoip": ["twitter"],
+      "required_domains": ["x.com", "twitter.com", "t.co"]
+    },
+    {
+      "name": "YouTube",
+      "geosite": ["youtube"],
+      "required_domains": ["youtube.com", "youtu.be", "googlevideo.com"]
+    },
+    {
       "name": "AI",
       "geosite": ["category-ai-!cn"]
     },
