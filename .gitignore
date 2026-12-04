@@ -1,0 +1,20 @@
+# Local reference repositories (not part of this project)
+/bybit-loon-rules/
+/g1-acq/
+
+# macOS / OS files
+.DS_Store
+._*
+Thumbs.db
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+
+# Editor / IDE files
+.vscode/
+.idea/
+*.swp
+*.swo

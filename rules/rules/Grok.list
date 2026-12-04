@@ -1,0 +1,9 @@
+# Rule: Grok
+# Upstream: geosite/xai
+# Count: 5
+# Local additions: overrides/Grok.list
+DOMAIN-SUFFIX,grok.com
+DOMAIN-SUFFIX,grokbot.com
+DOMAIN-SUFFIX,grokipedia.com
+DOMAIN-SUFFIX,x.ai
+DOMAIN-SUFFIX,grok.x.com

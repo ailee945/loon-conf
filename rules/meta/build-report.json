@@ -1,0 +1,108 @@
+{
+  "upstream_base": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/",
+  "rules": {
+    "Gemini": {
+      "raw_count": 50,
+      "final_count": 50,
+      "deduplicated": 0
+    },
+    "Claude": {
+      "raw_count": 21,
+      "final_count": 21,
+      "deduplicated": 0
+    },
+    "Grok": {
+      "raw_count": 5,
+      "final_count": 5,
+      "deduplicated": 0
+    },
+    "OpenAI": {
+      "raw_count": 24,
+      "final_count": 24,
+      "deduplicated": 0
+    },
+    "Meta": {
+      "raw_count": 681,
+      "final_count": 676,
+      "deduplicated": 5
+    },
+    "AI": {
+      "raw_count": 223,
+      "final_count": 223,
+      "deduplicated": 0
+    },
+    "Google": {
+      "raw_count": 1079,
+      "final_count": 848,
+      "deduplicated": 231
+    },
+    "AppleCN": {
+      "raw_count": 467,
+      "final_count": 304,
+      "deduplicated": 163
+    },
+    "AppleProxy": {
+      "raw_count": 1374,
+      "final_count": 1362,
+      "deduplicated": 12
+    },
+    "Telegram": {
+      "raw_count": 33,
+      "final_count": 33,
+      "deduplicated": 0
+    },
+    "Crypto": {
+      "raw_count": 250,
+      "final_count": 250,
+      "deduplicated": 0
+    },
+    "PayPal": {
+      "raw_count": 245,
+      "final_count": 245,
+      "deduplicated": 0
+    },
+    "Speedtest": {
+      "raw_count": 20,
+      "final_count": 20,
+      "deduplicated": 0
+    }
+  },
+  "upstream_urls": {
+    "geosite/google-gemini": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/google-gemini.list",
+    "geosite/anthropic": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/anthropic.list",
+    "geosite/xai": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/xai.list",
+    "geosite/openai": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/openai.list",
+    "geosite/meta": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/meta.list",
+    "geoip/facebook": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/facebook.list",
+    "geosite/category-ai-!cn": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ai-!cn.list",
+    "geosite/google": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/google.list",
+    "geosite/apple-cn": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple-cn.list",
+    "geosite/apple@cn": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple@cn.list",
+    "geosite/apple": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple.list",
+    "geosite/apple-intelligence": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple-intelligence.list",
+    "geosite/telegram": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/telegram.list",
+    "geoip/telegram": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/telegram.list",
+    "geosite/category-cryptocurrency": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-cryptocurrency.list",
+    "geosite/paypal": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/paypal.list",
+    "geosite/ookla-speedtest": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/ookla-speedtest.list"
+  },
+  "upstream_sha256": {
+    "geoip/facebook": "447943e1c0c91c4e9def549e21d262f3d1345ce5780a351cc079ca58471dd956",
+    "geoip/telegram": "b0a0a5a4280f2c713a26bf1763317be5aefeda02e4e78dab7c2efbda02663181",
+    "geosite/anthropic": "31ef22b857da25cdfb4080bde74a485fed52eccc6fc14311193f811945938d78",
+    "geosite/apple": "6a298a49dabbaa4390ae5212cb5297b4bb9dcf76b185ccb0d2919fdf4f41b2dc",
+    "geosite/apple-cn": "2a6e5b0f49bd6852ae302959b96133f51833cde4bf61cc2ad12053a09087c859",
+    "geosite/apple-intelligence": "3f01d5c8bff62b69e0ea0cae5b96c98bf004bf0a27afe0772a612f5644a61592",
+    "geosite/apple@cn": "bc3a9234d5cff840db0fc0314ef2d8ee4a6aa048c07b3bd407df43ef07ab15fc",
+    "geosite/category-ai-!cn": "9dcb43c9774faf3df425b6ce2209592e88d5ea7deb31e27a37d36d8801d3f669",
+    "geosite/category-cryptocurrency": "37a6c7aaec02e4930184b4e2945f280c1ed2fac8c30f95464d1886327e2377b2",
+    "geosite/google": "392bf4c5ac896126cc2e358b65589717796e8e7c9f526011487988331e6298d8",
+    "geosite/google-gemini": "1026b66232b74937770793fb1f6b8079740334dde473b9c3d31af15fc020921c",
+    "geosite/meta": "96a06540a8436db17c5cda7579a3c02e7c3be609bd0384a9ead3039a9714fbd8",
+    "geosite/ookla-speedtest": "bb527d8171b83cec05ce4eb2018ed5b92f15151a10535901b2a03ac29d446c23",
+    "geosite/openai": "8a4f1b16302f882117d3c106d2ac21f108acbd4714dd7373d403745c0f338aa8",
+    "geosite/paypal": "ceff7120641d50e10bb1dafa2578459db50a7511d28df1176322a9730c1ccda2",
+    "geosite/telegram": "2448b2699519cd258b10232fcacd01e89b7db04c8ce7fc860a4962518370a329",
+    "geosite/xai": "a2f0b854f780d17cbfde418f39e49e9770203aaa65bb3ee49691a4e98407c444"
+  }
+}

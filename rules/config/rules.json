@@ -1,0 +1,75 @@
+{
+  "upstream_base": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/",
+  "rules": [
+    {
+      "name": "Gemini",
+      "geosite": ["google-gemini"]
+    },
+    {
+      "name": "Claude",
+      "geosite": ["anthropic"]
+    },
+    {
+      "name": "Grok",
+      "geosite": ["xai"]
+    },
+    {
+      "name": "OpenAI",
+      "geosite": ["openai"]
+    },
+    {
+      "name": "Meta",
+      "geosite": ["meta"],
+      "geoip": ["facebook"],
+      "required_domains": [
+        "meta.ai",
+        "muse.ai",
+        "instagram.com",
+        "facebook.com",
+        "threads.net"
+      ]
+    },
+    {
+      "name": "AI",
+      "geosite": ["category-ai-!cn"]
+    },
+    {
+      "name": "Google",
+      "geosite": ["google"]
+    },
+    {
+      "name": "AppleCN",
+      "geosite": ["apple-cn", "apple@cn"]
+    },
+    {
+      "name": "AppleProxy",
+      "geosite": ["apple", "apple-intelligence"],
+      "exclude_geosite": ["apple-cn", "apple@cn"]
+    },
+    {
+      "name": "Telegram",
+      "geosite": ["telegram"],
+      "geoip": ["telegram"]
+    },
+    {
+      "name": "Crypto",
+      "geosite": ["category-cryptocurrency"],
+      "required_domains": [
+        "okx.com",
+        "binance.com",
+        "bybit.com",
+        "bitget.com",
+        "coinbase.com",
+        "kraken.com"
+      ]
+    },
+    {
+      "name": "PayPal",
+      "geosite": ["paypal"]
+    },
+    {
+      "name": "Speedtest",
+      "geosite": ["ookla-speedtest"]
+    }
+  ]
+}

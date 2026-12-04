@@ -1,0 +1,46 @@
+name: Update Loon Rules
+
+on:
+  schedule:
+    # Daily at 06:08 Beijing Time (UTC+8)
+    - cron: '8 22 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-loon-rules
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+        with:
+          ref: main
+
+      - name: Run self-checks
+        run: python3 rules/tools/generate.py --check
+
+      - name: Generate Loon rules
+        run: python3 rules/tools/generate.py
+
+      - name: Commit updated rules
+        shell: bash
+        run: |
+          git add -- rules/rules rules/meta/build-report.json
+          if git diff --cached --quiet; then
+            echo 'No rule changes detected.' >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'chore(rules): refresh generated Loon rules'
+          git push origin HEAD:main

@@ -1,0 +1,56 @@
+# loon-conf
+
+个人自用的 Loon 配置仓库，统一维护分流规则（`rules/`）与插件（`plugins/`）。
+
+## 目录结构
+
+```text
+loon-conf/
+├── .github/workflows/          # GitHub Actions 自动构建（每日 06:08 及 push 触发）
+│   └── update-rules.yml
+├── plugins/                    # Loon 插件 (.lpx)
+│   └── g1-acq-plus.lpx
+├── rules/                      # 分流规则项目与自动生成产物
+│   ├── config/rules.json       # 声明式规则清单
+│   ├── overrides/              # 可选的本地补充规则
+│   ├── tools/generate.py       # 零依赖 Python 构建与校验脚本
+│   ├── meta/build-report.json  # 上游校验值与条数统计
+│   └── rules/                  # 自动生成的 Loon 规则文件 (*.list)
+├── .gitignore
+└── README.md
+```
+
+## 分流规则 (`rules/rules/`)
+
+所有规则均基于 [MetaCubeX/meta-rules-dat](https://github.com/MetaCubeX/meta-rules-dat) 自动生成与去重，详细信息见 [rules/README.md](rules/README.md)。
+
+| 规则 | 订阅地址 |
+| --- | --- |
+| `AppleCN` | `https://raw.githubusercontent.com/ailee945/loon-conf/main/rules/rules/AppleCN.list` |
+| `AppleProxy` | `https://raw.githubusercontent.com/ailee945/loon-conf/main/rules/rules/AppleProxy.list` |
+| `Gemini` | `https://raw.githubusercontent.com/ailee945/loon-conf/main/rules/rules/Gemini.list` |
+| `Claude` | `https://raw.githubusercontent.com/ailee945/loon-conf/main/rules/rules/Claude.list` |
+| `Grok` | `https://raw.githubusercontent.com/ailee945/loon-conf/main/rules/rules/Grok.list` |
+| `OpenAI` | `https://raw.githubusercontent.com/ailee945/loon-conf/main/rules/rules/OpenAI.list` |
+| `Meta` | `https://raw.githubusercontent.com/ailee945/loon-conf/main/rules/rules/Meta.list` |
+| `AI` | `https://raw.githubusercontent.com/ailee945/loon-conf/main/rules/rules/AI.list` |
+| `Google` | `https://raw.githubusercontent.com/ailee945/loon-conf/main/rules/rules/Google.list` |
+| `Telegram` | `https://raw.githubusercontent.com/ailee945/loon-conf/main/rules/rules/Telegram.list` |
+| `Crypto` | `https://raw.githubusercontent.com/ailee945/loon-conf/main/rules/rules/Crypto.list` |
+| `PayPal` | `https://raw.githubusercontent.com/ailee945/loon-conf/main/rules/rules/PayPal.list` |
+| `Speedtest` | `https://raw.githubusercontent.com/ailee945/loon-conf/main/rules/rules/Speedtest.list` |
+
+> 在 Loon 中使用时，建议将 `AppleCN`（直连）排在 `AppleProxy`（代理）之前。
+
+### 本地更新规则
+
+```bash
+python3 rules/tools/generate.py --check
+python3 rules/tools/generate.py
+```
+
+## 插件 (`plugins/`)
+
+| 插件 | 说明 | 订阅地址 |
+| --- | --- | --- |
+| `g1-acq-plus.lpx` | G1 ACQ v7.16.0（Google One SKU 管理，同步自 `crhywun/g1-acq`） | `https://raw.githubusercontent.com/ailee945/loon-conf/main/plugins/g1-acq-plus.lpx` |
