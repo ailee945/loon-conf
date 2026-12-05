@@ -1,0 +1,17 @@
+{
+  "plugins": [
+    {
+      "id": "g1-acq-plus",
+      "output": "g1-acq-plus.lpx",
+      "repo": "crhywun/g1-acq",
+      "version": "v7.16.0",
+      "commit": "bd66c6de83f609b90a1a450f481c47c91763edf8",
+      "source_url": "https://gitlab.com/crhywun/g1-acq/-/raw/v7.16.0/g1-acq-ultra-discount.sgmodule",
+      "script_urls": [
+        "https://gitlab.com/crhywun/g1-acq/-/raw/v7.16.0/g1-acq-discount.js",
+        "https://gitlab.com/crhywun/g1-acq/-/raw/v7.16.0/g1-sku-report-discount.js"
+      ],
+      "output_sha256": "b2cc4b64cb5777f38b6b9c0513c4384abcdeb0604ea56bb18b1d9b0fedd455ae"
+    }
+  ]
+}

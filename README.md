@@ -6,9 +6,13 @@
 
 ```text
 loon-conf/
-├── .github/workflows/          # GitHub Actions 自动构建（每日 06:08 及 push 触发）
-│   └── update-rules.yml
-├── plugins/                    # Loon 插件 (.lpx)
+├── .github/workflows/          # GitHub Actions 自动构建（规则每日 06:08、插件每日 06:18）
+│   ├── update-rules.yml
+│   └── update-plugins.yml
+├── plugins/                    # Loon 插件 (.lpx) 与自动同步流水线
+│   ├── config/plugins.json     # 声明式插件同步清单
+│   ├── tools/sync.py           # 零依赖 Python 同步与 Surge→Loon 转换脚本
+│   ├── meta/sync-report.json   # 上游标签、提交 SHA 与产物校验记录
 │   └── g1-acq-plus.lpx
 ├── rules/                      # 分流规则项目与自动生成产物
 │   ├── config/rules.json       # 声明式规则清单
@@ -55,4 +59,11 @@ python3 rules/tools/generate.py
 
 | 插件 | 说明 | 订阅地址 |
 | --- | --- | --- |
-| `g1-acq-plus.lpx` | G1 ACQ v7.16.0（Google One SKU 管理，同步自 `crhywun/g1-acq`） | `https://raw.githubusercontent.com/ailee945/loon-conf/main/plugins/g1-acq-plus.lpx` |
+| `g1-acq-plus.lpx` | G1 ACQ v7.16.0（Google One SKU 管理，自动同步自 `crhywun/g1-acq`） | `https://raw.githubusercontent.com/ailee945/loon-conf/main/plugins/g1-acq-plus.lpx` |
+
+### 本地同步插件
+
+```bash
+python3 plugins/tools/sync.py --check
+python3 plugins/tools/sync.py
+```

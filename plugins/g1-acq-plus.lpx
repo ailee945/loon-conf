@@ -1,9 +1,9 @@
 #!name=G1 ACQ v7.16.0 (SKU 管理)
-#!desc=v7.16.0：同步自 crhywun/g1-acq。内置五套模板：1 元 Pro · 月付源核对（g1.ios.2tb.ai.m / g1.ios.ai.2tb.m.ip_3mo_75p.acq → com.google.gemini.2tb.ai.m.3month_ip_99p）、土区 20TB（g1.ios.20tb.m.v2 → com.google.one.20tb.m）、土区 30TB（g1.ios.30tb.ai.pro.m → com.google.one.30tb.m）、Ultra 20TB/30TB 三个月 75p（2.5折）、2TB/Pro 12个月 90p（一折）；默认启用 20TB/30TB 75p 与 2TB 12个月 90p。支持本地可视化管理、手动映射、原始 SKU 采集与 JSON 导出（https://one.google.com/g1-sku-report）。
+#!desc=v7.16.0：自动同步自 crhywun/g1-acq。五套模板：1 元 Pro · 月付源核对、土区20TB历史1989.99TRY、土区30TB历史2949.99TRY、Ultra三个月75p、Pro12个月90p；1元Pro用exact g1.ios.2tb.ai.m（旧Pro月付）和exact g1.ios.ai.2tb.m.ip_3mo_75p.acq（AI月付候选，尚缺官方iOS同字段绑定与实机身份）→裸com.google.gemini.2tb.ai.m.3month_ip_99p；年度/helium/20/30TB不加入1元模板；土区20TB exact g1.ios.20tb.m.v2→com.google.o…
 #!system=iOS
 
 [Rule]
-# 拦截 UDP 443，促使支持回退的 HTTP/3 请求改走 TCP（需 Loon 3.1.7+）
+# 拦截 UDP 443，促使支持回退的 HTTP/3 请求改走 TCP。
 AND,((PROTOCOL,UDP),(DEST-PORT,443)),REJECT
 
 [Script]
