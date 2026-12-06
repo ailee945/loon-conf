@@ -1,6 +1,6 @@
 # Rule: OpenAI
 # Upstream: geosite/openai
-# Count: 24
+# Count: 28
 # Local additions: overrides/OpenAI.list
 DOMAIN-SUFFIX,chat.com
 DOMAIN-SUFFIX,chatgpt.com
@@ -11,6 +11,8 @@ DOMAIN-SUFFIX,oaistatsig.com
 DOMAIN-SUFFIX,oaiusercontent.com
 DOMAIN-SUFFIX,openai.com
 DOMAIN-SUFFIX,openai.org
+DOMAIN-SUFFIX,openaimerge.com
+DOMAIN-SUFFIX,searchgpt.com
 DOMAIN-SUFFIX,sora.com
 DOMAIN-SUFFIX,chatgpt.livekit.cloud
 DOMAIN-SUFFIX,host.livekit.cloud
@@ -21,8 +23,10 @@ DOMAIN,openai.qualtrics.com
 DOMAIN,openaiapi-site.azureedge.net
 DOMAIN,openaicom.imgix.net
 DOMAIN,production-openaicom-storage.azureedge.net
+DOMAIN,o207216.ingest.sentry.io
 DOMAIN,o33249.ingest.sentry.io
 DOMAIN,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
+DOMAIN,o207216.ingest.us.sentry.io
 DOMAIN,o33249.ingest.us.sentry.io
 DOMAIN,openaiassets.blob.core.windows.net
 DOMAIN,openaicomproductionae4b.blob.core.windows.net
