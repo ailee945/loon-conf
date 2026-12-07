@@ -1,0 +1,47 @@
+name: Build FlClash Override
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'flclash/config/**'
+      - 'flclash/tools/**'
+      - '.github/workflows/build-flclash.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-flclash-override
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+        with:
+          ref: main
+
+      - name: Validate and build FlClash override
+        run: |
+          ruby flclash/tools/build.rb --check
+          ruby flclash/tools/build.rb
+          node --check flclash/override.js
+
+      - name: Commit updated override script
+        shell: bash
+        run: |
+          git add -- flclash/override.js
+          if git diff --cached --quiet; then
+            echo 'No FlClash override changes detected.' >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'chore(flclash): rebuild override.js'
+          git push origin HEAD:main

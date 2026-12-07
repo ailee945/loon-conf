@@ -1,14 +1,19 @@
 # loon-conf
 
-个人自用的 Loon 配置仓库，统一维护分流规则（`rules/`）与插件（`plugins/`）。
+个人自用的代理配置仓库，统一维护 Loon 分流规则（`rules/`）、Loon 插件（`plugins/`）与 FlClash 覆写脚本（`flclash/`）。
 
 ## 目录结构
 
 ```text
 loon-conf/
-├── .github/workflows/          # GitHub Actions 自动构建（规则每日 06:08、插件每日 06:18）
+├── .github/workflows/          # GitHub Actions 自动构建（规则每日 06:08、插件每日 06:18、FlClash 按变更构建）
 │   ├── update-rules.yml
-│   └── update-plugins.yml
+│   ├── update-plugins.yml
+│   └── build-flclash.yml
+├── flclash/                    # FlClash（Mihomo）纯净覆写脚本与构建工具
+│   ├── config/                 # 策略组、原生 .mrs 规则集、DNS 与 Sniffer 配置
+│   ├── tools/                  # 零依赖 Ruby 构建脚本与合并模板
+│   └── override.js             # 自动生成的 FlClash 覆写脚本（可直接通过 URL 导入）
 ├── plugins/                    # Loon 插件 (.lpx) 与自动同步流水线
 │   ├── config/plugins.json     # 声明式插件同步清单
 │   ├── tools/sync.py           # 零依赖 Python 同步与 Surge→Loon 转换脚本
@@ -66,4 +71,20 @@ python3 rules/tools/generate.py
 ```bash
 python3 plugins/tools/sync.py --check
 python3 plugins/tools/sync.py
+```
+
+## FlClash 覆写 (`flclash/`)
+
+对齐 Loon 策略组结构并全面使用 [MetaCubeX/meta-rules-dat](https://github.com/MetaCubeX/meta-rules-dat) 原生 `.mrs` 规则集（`Crypto` 同步本仓库 `rules/rules/Crypto.list`），不含任何节点或隐私信息，详细信息见 [flclash/README.md](flclash/README.md)。
+
+| 产物 | 说明 | 导入地址 |
+| --- | --- | --- |
+| `override.js` | FlClash 扩展覆写脚本（策略组、`.mrs` 规则集、分流 DNS 与 Sniffer） | `https://raw.githubusercontent.com/ailee945/loon-conf/main/flclash/override.js` |
+
+### 本地构建 FlClash 覆写
+
+```bash
+ruby flclash/tools/build.rb --check
+ruby flclash/tools/build.rb
+node --check flclash/override.js
 ```
