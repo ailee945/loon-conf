@@ -1,24 +1,19 @@
 # loon-conf
 
-个人自用的代理配置仓库，统一维护 Loon 分流规则（`rules/`）、Loon 插件（`plugins/`）与 FlClash 覆写脚本（`flclash/`）。
+个人自用的代理配置仓库，统一维护 Loon 分流规则（`rules/`）与 FlClash 覆写脚本（`flclash/`）。
 
 ## 目录结构
 
 ```text
 loon-conf/
-├── .github/workflows/          # GitHub Actions 自动构建（规则每日 06:08、插件每日 06:18、FlClash 按变更构建）
+├── .github/workflows/          # GitHub Actions 自动构建（规则每日 06:08、FlClash 按变更构建）
 │   ├── update-rules.yml
-│   ├── update-plugins.yml
 │   └── build-flclash.yml
 ├── flclash/                    # FlClash（Mihomo）纯净覆写脚本与构建工具
 │   ├── config/                 # 策略组、原生 .mrs 规则集、DNS 与 Sniffer 配置
 │   ├── tools/                  # 零依赖 Ruby 构建脚本与合并模板
 │   └── override.js             # 自动生成的 FlClash 覆写脚本（可直接通过 URL 导入）
-├── plugins/                    # Loon 插件 (.lpx) 与自动同步流水线
-│   ├── config/plugins.json     # 声明式插件同步清单
-│   ├── tools/sync.py           # 零依赖 Python 同步与 Surge→Loon 转换脚本
-│   ├── meta/sync-report.json   # 上游标签、提交 SHA 与产物校验记录
-│   └── g1-acq-plus.lpx
+├── plugins/                    # Loon 插件 (.lpx)
 ├── rules/                      # 分流规则项目与自动生成产物
 │   ├── config/rules.json       # 声明式规则清单
 │   ├── overrides/              # 可选的本地补充规则
@@ -58,19 +53,6 @@ loon-conf/
 ```bash
 python3 rules/tools/generate.py --check
 python3 rules/tools/generate.py
-```
-
-## 插件 (`plugins/`)
-
-| 插件 | 说明 | 订阅地址 |
-| --- | --- | --- |
-| `g1-acq-plus.lpx` | G1 ACQ v7.16.0（Google One SKU 管理，自动同步自 `crhywun/g1-acq`） | `https://raw.githubusercontent.com/ailee945/loon-conf/main/plugins/g1-acq-plus.lpx` |
-
-### 本地同步插件
-
-```bash
-python3 plugins/tools/sync.py --check
-python3 plugins/tools/sync.py
 ```
 
 ## FlClash 覆写 (`flclash/`)
