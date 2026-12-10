@@ -1,6 +1,3 @@
-# Local reference repositories (not part of this project)
-/bybit-loon-rules/
-
 # macOS / OS files
 .DS_Store
 ._*

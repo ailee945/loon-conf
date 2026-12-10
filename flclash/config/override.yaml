@@ -74,6 +74,11 @@ proxy-groups:
     proxies: ["Proxy", "美国", "香港", "台湾", "日本", "韩国", "新加坡"]
     icon: "https://raw.githubusercontent.com/lobehub/lobe-icons/refs/heads/master/packages/static-png/light/anthropic.png"
 
+  - name: "Grok"
+    type: "select"
+    proxies: ["Proxy", "美国", "香港", "台湾", "日本", "韩国", "新加坡"]
+    icon: "https://raw.githubusercontent.com/lobehub/lobe-icons/refs/heads/master/packages/static-png/light/grok.png"
+
   - name: "YouTube"
     type: "select"
     proxies: ["Proxy", "美国", "香港", "台湾", "日本", "韩国", "新加坡"]
@@ -242,6 +247,15 @@ proxy-groups:
 
 # 规则集：全部使用 Mihomo 原生 .mrs（MetaCubeX/meta-rules-dat）与 loon-conf 同步的 Crypto.list。
 rule-providers:
+  Grok:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/xai.mrs
+    path: "./ruleset/meta/xai.mrs"
+    interval: 86400
+    proxy: Proxy
+
   AI:
     type: http
     behavior: domain
@@ -431,8 +445,9 @@ rule-providers:
     interval: 86400
     proxy: Proxy
 
-# 从上往下匹配：AppleCN 排在 Apple/AppleIntelligence 之前；IP 类靠前规则带 no-resolve。
+# 从上往下匹配：Grok 排在 AI/X 之前，AppleCN 排在 Apple/AppleIntelligence 之前；IP 类靠前规则带 no-resolve。
 rules:
+  - RULE-SET,Grok,Grok
   - RULE-SET,AI,AI
   - RULE-SET,Meta,Meta
   - RULE-SET,Meta_IP,Meta,no-resolve

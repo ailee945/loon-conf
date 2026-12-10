@@ -119,6 +119,20 @@ const main = (config) => {
       "icon": "https://raw.githubusercontent.com/lobehub/lobe-icons/refs/heads/master/packages/static-png/light/anthropic.png"
     },
     {
+      "name": "Grok",
+      "type": "select",
+      "proxies": [
+        "Proxy",
+        "美国",
+        "香港",
+        "台湾",
+        "日本",
+        "韩国",
+        "新加坡"
+      ],
+      "icon": "https://raw.githubusercontent.com/lobehub/lobe-icons/refs/heads/master/packages/static-png/light/grok.png"
+    },
+    {
       "name": "YouTube",
       "type": "select",
       "proxies": [
@@ -383,6 +397,15 @@ const main = (config) => {
     }
   ],
   "rule-providers": {
+    "Grok": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/xai.mrs",
+      "path": "./ruleset/meta/xai.mrs",
+      "interval": 86400,
+      "proxy": "Proxy"
+    },
     "AI": {
       "type": "http",
       "behavior": "domain",
@@ -574,6 +597,7 @@ const main = (config) => {
     }
   },
   "rules": [
+    "RULE-SET,Grok,Grok",
     "RULE-SET,AI,AI",
     "RULE-SET,Meta,Meta",
     "RULE-SET,Meta_IP,Meta,no-resolve",
