@@ -1,6 +1,6 @@
 # Rule: Gemini
 # Upstream: geosite/google-gemini
-# Count: 57
+# Count: 58
 # Local additions: overrides/Gemini.list
 DOMAIN-SUFFIX,ai.studio
 DOMAIN-SUFFIX,antigravity-unleash.goog
@@ -8,6 +8,7 @@ DOMAIN-SUFFIX,antigravity.google
 DOMAIN-SUFFIX,deepmind.com
 DOMAIN-SUFFIX,deepmind.google
 DOMAIN-SUFFIX,flow.google
+DOMAIN-SUFFIX,g.ai
 DOMAIN-SUFFIX,gemini.google
 DOMAIN-SUFFIX,gemma.ai
 DOMAIN-SUFFIX,generativeai.google

@@ -1,6 +1,6 @@
 # Rule: YouTube
 # Upstream: geosite/youtube
-# Count: 177
+# Count: 178
 # Local additions: overrides/YouTube.list
 DOMAIN-SUFFIX,youtube
 DOMAIN-SUFFIX,ggpht.cn
@@ -8,6 +8,7 @@ DOMAIN-SUFFIX,ggpht.com
 DOMAIN-SUFFIX,googlevideo.com
 DOMAIN-SUFFIX,withyoutube.com
 DOMAIN-SUFFIX,youtu.be
+DOMAIN-SUFFIX,youtube-3rd-party.com
 DOMAIN-SUFFIX,youtube-nocookie.com
 DOMAIN-SUFFIX,youtube.ae
 DOMAIN-SUFFIX,youtube.al
