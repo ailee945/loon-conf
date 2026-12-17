@@ -607,9 +607,7 @@ const main = (config) => {
       ]
     },
     "respect-rules": true,
-    "fallback": [
-
-    ]
+    "fallback": []
   },
   "sniffer": {
     "enable": true,
