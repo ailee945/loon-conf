@@ -555,7 +555,7 @@ const main = (config) => {
     const dnsConfig = {
   "dns": {
     "enable": true,
-    "ipv6": true,
+    "ipv6": false,
     "prefer-h3": false,
     "ipv6-timeout": 100,
     "enhanced-mode": "fake-ip",
@@ -571,6 +571,7 @@ const main = (config) => {
       "localhost.ptlogin2.qq.com",
       "localhost.sec.qq.com",
       "geosite:private",
+      "geosite:cn",
       "+.ts.net",
       "captive.apple.com",
       "dns.msftncsi.com",
@@ -638,7 +639,9 @@ const main = (config) => {
     },
     "skip-domain": [
       "Mijia Cloud",
-      "+.push.apple.com"
+      "+.push.apple.com",
+      "+.weixin.qq.com",
+      "+.wechat.com"
     ]
   }
 };
