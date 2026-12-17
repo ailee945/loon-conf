@@ -1,6 +1,6 @@
 # Rule: Meta
 # Upstream: geosite/meta, geoip/facebook
-# Count: 675
+# Count: 677
 # Local additions: overrides/Meta.list
 DOMAIN-SUFFIX,aboutfacebook.com
 DOMAIN-SUFFIX,accessfacebookfromschool.com
@@ -572,7 +572,8 @@ IP-CIDR6,2a03:2887:ff33::/48,no-resolve
 IP-CIDR6,2a03:2887:ff37::/48,no-resolve
 IP-CIDR6,2a03:2887:ff38::/46,no-resolve
 IP-CIDR6,2a03:2887:ff3e::/47,no-resolve
-IP-CIDR6,2a03:2887:ff40::/46,no-resolve
+IP-CIDR6,2a03:2887:ff41::/48,no-resolve
+IP-CIDR6,2a03:2887:ff42::/47,no-resolve
 IP-CIDR6,2a03:2887:ff44::/47,no-resolve
 IP-CIDR6,2a03:2887:ff48::/46,no-resolve
 IP-CIDR6,2a03:2887:ff4d::/48,no-resolve
@@ -596,6 +597,7 @@ IP-CIDR6,2c0f:ef78:3::/48,no-resolve
 IP-CIDR6,2c0f:ef78:5::/48,no-resolve
 IP-CIDR6,2c0f:ef78:9::/48,no-resolve
 IP-CIDR6,2c0f:ef78:c::/47,no-resolve
+IP-CIDR6,2c0f:ef78:e::/48,no-resolve
 DOMAIN,fbcdn-a.akamaihd.net
 IP-CIDR,102.132.112.0/24,no-resolve
 IP-CIDR,102.132.115.0/24,no-resolve
