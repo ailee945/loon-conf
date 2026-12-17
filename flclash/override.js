@@ -43,19 +43,6 @@ const main = (config) => {
       "empty-fallback": "DIRECT"
     },
     {
-      "name": "韩国",
-      "type": "select",
-      "proxies": [
-        "韩国-Auto",
-        "韩国-Fallback"
-      ],
-      "icon": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Korea.png",
-      "include-all": true,
-      "filter": "(?i)🇰🇷|韩国|韓|首尔|\\b(KR|KOR|Korea)\\d*\\b",
-      "exclude-filter": "(?i)回国|校园|游戏|🎮|\\bGAME\\b",
-      "empty-fallback": "DIRECT"
-    },
-    {
       "name": "新加坡",
       "type": "select",
       "proxies": [
@@ -82,7 +69,7 @@ const main = (config) => {
       "empty-fallback": "DIRECT"
     },
     {
-      "name": "默认代理",
+      "name": "Final",
       "type": "select",
       "proxies": [
         "Proxy",
@@ -97,7 +84,6 @@ const main = (config) => {
         "香港",
         "台湾",
         "日本",
-        "韩国",
         "新加坡",
         "美国",
         "DIRECT"
@@ -113,24 +99,9 @@ const main = (config) => {
         "香港",
         "台湾",
         "日本",
-        "韩国",
         "新加坡"
       ],
       "icon": "https://raw.githubusercontent.com/lobehub/lobe-icons/refs/heads/master/packages/static-png/light/anthropic.png"
-    },
-    {
-      "name": "Grok",
-      "type": "select",
-      "proxies": [
-        "Proxy",
-        "美国",
-        "香港",
-        "台湾",
-        "日本",
-        "韩国",
-        "新加坡"
-      ],
-      "icon": "https://raw.githubusercontent.com/lobehub/lobe-icons/refs/heads/master/packages/static-png/light/grok.png"
     },
     {
       "name": "YouTube",
@@ -141,7 +112,6 @@ const main = (config) => {
         "香港",
         "台湾",
         "日本",
-        "韩国",
         "新加坡"
       ],
       "icon": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/YouTube.png"
@@ -155,7 +125,6 @@ const main = (config) => {
         "香港",
         "台湾",
         "日本",
-        "韩国",
         "新加坡",
         "DIRECT"
       ],
@@ -170,7 +139,6 @@ const main = (config) => {
         "香港",
         "台湾",
         "日本",
-        "韩国",
         "新加坡"
       ],
       "icon": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Telegram.png"
@@ -184,7 +152,6 @@ const main = (config) => {
         "香港",
         "台湾",
         "日本",
-        "韩国",
         "新加坡",
         "DIRECT"
       ],
@@ -199,7 +166,6 @@ const main = (config) => {
         "香港",
         "台湾",
         "日本",
-        "韩国",
         "新加坡",
         "DIRECT"
       ],
@@ -214,7 +180,6 @@ const main = (config) => {
         "香港",
         "台湾",
         "日本",
-        "韩国",
         "新加坡",
         "DIRECT"
       ],
@@ -229,7 +194,6 @@ const main = (config) => {
         "香港",
         "台湾",
         "日本",
-        "韩国",
         "新加坡"
       ],
       "icon": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/X.png"
@@ -243,7 +207,6 @@ const main = (config) => {
         "香港",
         "台湾",
         "日本",
-        "韩国",
         "新加坡"
       ],
       "icon": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Facebook.png"
@@ -257,7 +220,6 @@ const main = (config) => {
         "香港",
         "台湾",
         "日本",
-        "韩国",
         "新加坡",
         "DIRECT"
       ],
@@ -330,28 +292,6 @@ const main = (config) => {
       "empty-fallback": "DIRECT"
     },
     {
-      "name": "韩国-Auto",
-      "type": "url-test",
-      "url": "http://www.gstatic.com/generate_204",
-      "interval": 300,
-      "tolerance": 40,
-      "include-all": true,
-      "filter": "(?i)🇰🇷|韩国|韓|首尔|\\b(KR|KOR|Korea)\\d*\\b",
-      "exclude-filter": "(?i)回国|校园|游戏|🎮|\\bGAME\\b",
-      "empty-fallback": "DIRECT"
-    },
-    {
-      "name": "韩国-Fallback",
-      "type": "fallback",
-      "url": "http://www.gstatic.com/generate_204",
-      "interval": 300,
-      "timeout": 3000,
-      "include-all": true,
-      "filter": "(?i)🇰🇷|韩国|韓|首尔|\\b(KR|KOR|Korea)\\d*\\b",
-      "exclude-filter": "(?i)回国|校园|游戏|🎮|\\bGAME\\b",
-      "empty-fallback": "DIRECT"
-    },
-    {
       "name": "新加坡-Auto",
       "type": "url-test",
       "url": "http://www.gstatic.com/generate_204",
@@ -397,15 +337,6 @@ const main = (config) => {
     }
   ],
   "rule-providers": {
-    "Grok": {
-      "type": "http",
-      "behavior": "domain",
-      "format": "mrs",
-      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/xai.mrs",
-      "path": "./ruleset/meta/xai.mrs",
-      "interval": 86400,
-      "proxy": "Proxy"
-    },
     "AI": {
       "type": "http",
       "behavior": "domain",
@@ -534,10 +465,10 @@ const main = (config) => {
     },
     "Crypto": {
       "type": "http",
-      "behavior": "classical",
-      "format": "text",
-      "url": "https://raw.githubusercontent.com/ailee945/loon-conf/main/rules/rules/Crypto.list",
-      "path": "./ruleset/loon-conf/Crypto.list",
+      "behavior": "domain",
+      "format": "mrs",
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-cryptocurrency.mrs",
+      "path": "./ruleset/meta/category-cryptocurrency.mrs",
       "interval": 86400,
       "proxy": "Proxy"
     },
@@ -597,7 +528,6 @@ const main = (config) => {
     }
   },
   "rules": [
-    "RULE-SET,Grok,Grok",
     "RULE-SET,AI,AI",
     "RULE-SET,Meta,Meta",
     "RULE-SET,Meta_IP,Meta,no-resolve",
@@ -619,7 +549,7 @@ const main = (config) => {
     "RULE-SET,LAN_IP,DIRECT,no-resolve",
     "RULE-SET,CN,DIRECT",
     "RULE-SET,CN_IP,DIRECT",
-    "MATCH,默认代理"
+    "MATCH,Final"
   ]
 };
     const dnsConfig = {
@@ -641,8 +571,10 @@ const main = (config) => {
       "localhost.ptlogin2.qq.com",
       "localhost.sec.qq.com",
       "geosite:private",
-      "dns.msftnsci.com",
-      "www.msftnsci.com",
+      "+.ts.net",
+      "captive.apple.com",
+      "dns.msftncsi.com",
+      "www.msftncsi.com",
       "www.msftconnecttest.com"
     ],
     "use-hosts": true,
@@ -674,7 +606,9 @@ const main = (config) => {
       ]
     },
     "respect-rules": true,
-    "fallback": []
+    "fallback": [
+
+    ]
   },
   "sniffer": {
     "enable": true,

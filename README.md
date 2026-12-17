@@ -57,7 +57,7 @@ python3 rules/tools/generate.py
 
 ## FlClash 覆写 (`flclash/`)
 
-对齐 Loon 策略组结构并全面使用 [MetaCubeX/meta-rules-dat](https://github.com/MetaCubeX/meta-rules-dat) 原生 `.mrs` 规则集（`Crypto` 同步本仓库 `rules/rules/Crypto.list`），不含任何节点或隐私信息，详细信息见 [flclash/README.md](flclash/README.md)。
+对齐 Loon 策略组结构并 100% 使用 [MetaCubeX/meta-rules-dat](https://github.com/MetaCubeX/meta-rules-dat) 原生 `.mrs` 规则集，不含任何节点或隐私信息，详细信息见 [flclash/README.md](flclash/README.md)。
 
 | 产物 | 说明 | 导入地址 |
 | --- | --- | --- |

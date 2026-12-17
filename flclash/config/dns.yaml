@@ -17,8 +17,10 @@ dns:
     - "localhost.ptlogin2.qq.com"
     - "localhost.sec.qq.com"
     - "geosite:private"
-    - "dns.msftnsci.com"
-    - "www.msftnsci.com"
+    - "+.ts.net"
+    - "captive.apple.com"
+    - "dns.msftncsi.com"
+    - "www.msftncsi.com"
     - "www.msftconnecttest.com"
   use-hosts: true
   use-system-hosts: true

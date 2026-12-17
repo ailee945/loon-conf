@@ -1,6 +1,6 @@
 # Rule: Crypto
 # Upstream: geosite/category-cryptocurrency
-# Count: 254
+# Count: 247
 # Local additions: overrides/Crypto.list
 DOMAIN-SUFFIX,1inch.io
 DOMAIN-SUFFIX,aave.com
@@ -73,22 +73,16 @@ DOMAIN-SUFFIX,byapis.com
 DOMAIN-SUFFIX,byapps.net
 DOMAIN-SUFFIX,bybdc6.com
 DOMAIN-SUFFIX,bybit-global.com
-DOMAIN-SUFFIX,bybit.ae
 DOMAIN-SUFFIX,bybit.biz
 DOMAIN-SUFFIX,bybit.cloud
 DOMAIN-SUFFIX,bybit.com
 DOMAIN-SUFFIX,bybit.eu
-DOMAIN-SUFFIX,bybit.global
-DOMAIN-SUFFIX,bybit.id
 DOMAIN-SUFFIX,bybit.kz
 DOMAIN-SUFFIX,bybit.org
-DOMAIN-SUFFIX,bybit.tr
-DOMAIN-SUFFIX,bybitgeorgia.ge
 DOMAIN-SUFFIX,bybitglobal.com
 DOMAIN-SUFFIX,bycbe.com
 DOMAIN-SUFFIX,bycsi.com
 DOMAIN-SUFFIX,byd3c3.com
-DOMAIN-SUFFIX,byffbb.com
 DOMAIN-SUFFIX,bymj.io
 DOMAIN-SUFFIX,bytick.com
 DOMAIN-SUFFIX,cex.io
@@ -253,6 +247,5 @@ DOMAIN,d3r7nsslvs6aaf.cloudfront.net
 DOMAIN,onekey.zendesk.com
 DOMAIN,straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com
 DOMAIN,deribit.cdn.prismic.io
-DOMAIN,monitor-frontend-collector.a.bybit-aws.com
 DOMAIN,zftksc.cdn-settings.appsflyersdk.com
 DOMAIN,zftksc.launches.appsflyersdk.com

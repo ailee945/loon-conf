@@ -1,10 +1,10 @@
 # FlClash 覆写配置
 
-纯净、无隐私数据的 FlClash（Mihomo）扩展覆写脚本：
-- 策略组对齐 Loon 配置（含香港、台湾、日本、韩国、新加坡、美国 6 个地区组及 Auto/Fallback）。
-- 规则集全面使用 [MetaCubeX/meta-rules-dat](https://github.com/MetaCubeX/meta-rules-dat) 原生 `.mrs` 二进制规则（`Crypto` 复用本仓库 `rules/rules/Crypto.list` 保持个人补充同步），在 FlClash 中每 24 小时自动刷新。
-- 内置国内/海外 DoH 分流与 `sniffer` 域名嗅探。
-- **不含**任何自建节点凭据、机场订阅链接、Tailscale 或个人域名。
+纯净、无隐私数据的 FlClash（Concord / Mihomo）扩展覆写脚本：
+- 策略组对齐 Loon 配置（含香港、台湾、日本、新加坡、美国 5 个地区组及 Auto/Fallback，兜底组为 `Final`）。
+- 规则集 100% 使用 [MetaCubeX/meta-rules-dat](https://github.com/MetaCubeX/meta-rules-dat) 原生 `.mrs` 二进制规则，不依赖 Loon 每日构建，在 FlClash 中每 24 小时自动刷新。
+- 内置国内/海外 DoH 分流与 `sniffer` 域名嗅探（已排除 `+.ts.net` 兼容 Tailscale MagicDNS）。
+- **不含**任何自建节点凭据、机场订阅链接、Tailscale 或个人域名；FlClash v0.9.6+ 的 Tailscale 建议直接通过内置 GUI 配置（`mesh.tailscale`）。
 
 ## 覆写脚本导入地址
 
