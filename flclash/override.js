@@ -528,6 +528,8 @@ const main = (config) => {
     }
   },
   "rules": [
+    "RULE-SET,LAN,DIRECT",
+    "RULE-SET,LAN_IP,DIRECT,no-resolve",
     "RULE-SET,AI,AI",
     "RULE-SET,Meta,Meta",
     "RULE-SET,Meta_IP,Meta,no-resolve",
@@ -545,8 +547,6 @@ const main = (config) => {
     "RULE-SET,Crypto,Crypto",
     "RULE-SET,PayPal,PayPal",
     "RULE-SET,Speedtest,Speedtest",
-    "RULE-SET,LAN,DIRECT",
-    "RULE-SET,LAN_IP,DIRECT,no-resolve",
     "RULE-SET,CN,DIRECT",
     "RULE-SET,CN_IP,DIRECT",
     "MATCH,Final"
@@ -556,20 +556,13 @@ const main = (config) => {
   "dns": {
     "enable": true,
     "ipv6": false,
-    "prefer-h3": false,
-    "ipv6-timeout": 100,
     "enhanced-mode": "fake-ip",
     "fake-ip-range": "198.18.0.1/16",
     "fake-ip-filter-mode": "blacklist",
     "fake-ip-ttl": 1,
     "fake-ip-filter": [
-      "+.lan",
-      "+.local",
       "time.*.com",
       "ntp.*.com",
-      "+.market.xiaomi.com",
-      "localhost.ptlogin2.qq.com",
-      "localhost.sec.qq.com",
       "geosite:private",
       "geosite:cn",
       "+.ts.net",
@@ -593,8 +586,8 @@ const main = (config) => {
       "https://1.12.12.12/dns-query#DIRECT"
     ],
     "direct-nameserver": [
-      "https://dns.alidns.com/dns-query#DIRECT",
-      "https://doh.pub/dns-query#DIRECT"
+      "https://223.5.5.5/dns-query#DIRECT",
+      "https://1.12.12.12/dns-query#DIRECT"
     ],
     "direct-nameserver-follow-policy": true,
     "nameserver-policy": {
@@ -602,12 +595,11 @@ const main = (config) => {
         "system"
       ],
       "geosite:cn": [
-        "https://dns.alidns.com/dns-query#DIRECT",
-        "https://doh.pub/dns-query#DIRECT"
+        "https://223.5.5.5/dns-query#DIRECT",
+        "https://1.12.12.12/dns-query#DIRECT"
       ]
     },
-    "respect-rules": true,
-    "fallback": []
+    "respect-rules": true
   },
   "sniffer": {
     "enable": true,
@@ -636,7 +628,6 @@ const main = (config) => {
       }
     },
     "skip-domain": [
-      "Mijia Cloud",
       "+.push.apple.com",
       "+.weixin.qq.com",
       "+.wechat.com"
