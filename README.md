@@ -61,7 +61,8 @@ python3 rules/tools/generate.py
 
 | 产物 | 说明 | 导入地址 |
 | --- | --- | --- |
-| `override.js` | FlClash 扩展覆写脚本（策略组、`.mrs` 规则集、分流 DNS 与 Sniffer） | `https://raw.githubusercontent.com/ailee945/loon-conf/main/flclash/override.js` |
+| `override.js` | FlClash 完整版覆写脚本（含地区 `Auto` / `Fallback`、`.mrs` 规则集、分流 DNS 与 Sniffer） | `https://raw.githubusercontent.com/ailee945/loon-conf/main/flclash/override.js` |
+| `override-simple.js` | FlClash 精简版覆写脚本（无 `Auto` / `Fallback`，地区组下直接选节点，其余与完整版一致） | `https://raw.githubusercontent.com/ailee945/loon-conf/main/flclash/override-simple.js` |
 
 ### 本地构建 FlClash 覆写
 

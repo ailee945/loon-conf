@@ -32,11 +32,12 @@ jobs:
           ruby flclash/tools/build.rb --check
           ruby flclash/tools/build.rb
           node --check flclash/override.js
+          node --check flclash/override-simple.js
 
       - name: Commit updated override script
         shell: bash
         run: |
-          git add -- flclash/override.js
+          git add -- flclash/override.js flclash/override-simple.js
           if git diff --cached --quiet; then
             echo 'No FlClash override changes detected.' >> "$GITHUB_STEP_SUMMARY"
             exit 0

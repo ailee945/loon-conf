@@ -8,8 +8,16 @@
 
 ## 覆写脚本导入地址
 
+- **完整版**（含各地区 `Auto` / `Fallback` 自动测速与故障转移组）：
+
 ```text
 https://raw.githubusercontent.com/ailee945/loon-conf/main/flclash/override.js
+```
+
+- **精简版**（无 `Auto` / `Fallback`，各地区分组下直接列出节点，其余规则与 DNS 完全一致）：
+
+```text
+https://raw.githubusercontent.com/ailee945/loon-conf/main/flclash/override-simple.js
 ```
 
 ## 在 FlClash 中使用
@@ -27,6 +35,7 @@ https://raw.githubusercontent.com/ailee945/loon-conf/main/flclash/override.js
 ruby flclash/tools/build.rb --check
 ruby flclash/tools/build.rb
 node --check flclash/override.js
+node --check flclash/override-simple.js
 ```
 
-推送到 `main` 分支后，`.github/workflows/build-flclash.yml` 也会自动校验并重新生成 `flclash/override.js`。
+推送到 `main` 分支后，`.github/workflows/build-flclash.yml` 也会自动校验并重新生成 `flclash/override.js` 与 `flclash/override-simple.js`。
