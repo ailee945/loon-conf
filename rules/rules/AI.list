@@ -1,6 +1,6 @@
 # Rule: AI
 # Upstream: geosite/category-ai-!cn
-# Count: 249
+# Count: 250
 # Local additions: overrides/AI.list
 DOMAIN-SUFFIX,agentclientprotocol.com
 DOMAIN-SUFFIX,ai.studio
@@ -96,6 +96,7 @@ DOMAIN-SUFFIX,jetbrains.ai
 DOMAIN-SUFFIX,jules.google
 DOMAIN-SUFFIX,kimi.ai
 DOMAIN-SUFFIX,kiro.dev
+DOMAIN-SUFFIX,kling.ai
 DOMAIN-SUFFIX,labs.google
 DOMAIN-SUFFIX,langchain.com
 DOMAIN-SUFFIX,liveperson.net
