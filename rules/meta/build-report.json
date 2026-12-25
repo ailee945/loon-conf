@@ -22,9 +22,9 @@
       "deduplicated": 0
     },
     "Meta": {
-      "raw_count": 682,
+      "raw_count": 681,
       "final_count": 677,
-      "deduplicated": 5
+      "deduplicated": 4
     },
     "X": {
       "raw_count": 72,
@@ -42,9 +42,9 @@
       "deduplicated": 0
     },
     "Google": {
-      "raw_count": 1088,
+      "raw_count": 968,
       "final_count": 851,
-      "deduplicated": 237
+      "deduplicated": 117
     },
     "AppleCN": {
       "raw_count": 469,
@@ -52,9 +52,9 @@
       "deduplicated": 163
     },
     "AppleProxy": {
-      "raw_count": 1374,
+      "raw_count": 1369,
       "final_count": 1362,
-      "deduplicated": 12
+      "deduplicated": 7
     },
     "Telegram": {
       "raw_count": 33,
@@ -101,26 +101,26 @@
     "geosite/ookla-speedtest": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/ookla-speedtest.list"
   },
   "upstream_sha256": {
-    "geoip/facebook": "9b9ec302d7d9f7b4e4d6d7c40deccfade691433997a4bf549715ac97f1016e8b",
+    "geoip/facebook": "172d54017d9d724bebee4ef5d03aed5e7cfe9f6235103e908fc2cdd36c77f4f0",
     "geoip/telegram": "b0a0a5a4280f2c713a26bf1763317be5aefeda02e4e78dab7c2efbda02663181",
     "geoip/twitter": "13a7b4a699cc3f054eab729038298fefd832c2659cadba58aba16d48e6e4b184",
-    "geosite/anthropic": "31ef22b857da25cdfb4080bde74a485fed52eccc6fc14311193f811945938d78",
-    "geosite/apple": "7e7470e6a0ce22cefd93d867feb4b329e82e28981c75dccce07bff8edbd3f4ca",
-    "geosite/apple-cn": "2a6e5b0f49bd6852ae302959b96133f51833cde4bf61cc2ad12053a09087c859",
+    "geosite/anthropic": "30b6815eb5dfd7e6af11933a8612537a110a72cf5e0b281864ef73b88d93ee9d",
+    "geosite/apple": "00129455f5fd9055fea7e7f2d6b6fa2b851a00640b560b44e95400dec2c2219b",
+    "geosite/apple-cn": "007806f3dae22353ae4c45cf1b5d3291499ad21a520df8157e5226f6e99caa2f",
     "geosite/apple-intelligence": "3f01d5c8bff62b69e0ea0cae5b96c98bf004bf0a27afe0772a612f5644a61592",
-    "geosite/apple@cn": "2ca19bb3e4c3432c12c616da47d234ee977b59c32be5cf3b62a17f12edc002c6",
-    "geosite/category-ai-!cn": "ec9bd031426ba7a1f8b3261d18bf1d79de5ce6bb4516bb9300683b65d7f08d8b",
-    "geosite/category-cryptocurrency": "6c78a0807c399138408ddd549d185a61124bd80253e613287a63c0873d08b82c",
-    "geosite/google": "602790bf2c21ba9cbe305d35915ff71177e6d24941db63fed639505a1df9922e",
-    "geosite/google-gemini": "e444b89cc9b7db9a29d57d4efc8c81c1720178847ff5060edfe53c6e02958edf",
-    "geosite/meta": "518977a655168a0a0f86e090633c4c4b1ee9f9da93b9752cf28c14fe13739c4e",
-    "geosite/ookla-speedtest": "bb527d8171b83cec05ce4eb2018ed5b92f15151a10535901b2a03ac29d446c23",
-    "geosite/openai": "7fe182c9abc1bdc1e6214ae92a2c333aedf8053ef73c2962504a2e4b36404066",
-    "geosite/paypal": "ceff7120641d50e10bb1dafa2578459db50a7511d28df1176322a9730c1ccda2",
+    "geosite/apple@cn": "5d1835fe2821fcd73f8eb8402c0e834377b812ab982d3cbc1ee74dd009cb8832",
+    "geosite/category-ai-!cn": "73a8ffebde93660a0f39623ccb7226001ea90637c7e20899a811126c7ee0534a",
+    "geosite/category-cryptocurrency": "2d16238a220c25c56cb0a5567faca82f0a05c229277728297f64a40c587cc49f",
+    "geosite/google": "7f3fd141568cb1e84844a7bfd2b449aa8751ad090f600be9457da54758038368",
+    "geosite/google-gemini": "eaf1ee894e230e05c8a4287a667364b8aba5c6985a84b754486ca73e6c7664cb",
+    "geosite/meta": "ed1b8ec7c884cbe39695150de198f50afc7862ad8112458313f94c268816bfbd",
+    "geosite/ookla-speedtest": "945e2a003086fdbe829770c25b7dca7a7e40492ac54f287f0e11a7a4f7fe0188",
+    "geosite/openai": "6b1c73476cb00e9b972818cbb0d435bba623e0743f06066153a1e976d6c1444c",
+    "geosite/paypal": "852680ac539ee418942dbda1d9a4a2bdaa81c12ffc7d445ed785a5cba757bb07",
     "geosite/telegram": "2448b2699519cd258b10232fcacd01e89b7db04c8ce7fc860a4962518370a329",
-    "geosite/twitter": "7bc17d19d2fa089b36993e56275eb0eb7355963f3e90a711364086442fd369c0",
-    "geosite/x": "95b3061e568e7697effde9c169f273b0ece81205f2b2af8828463e1d68b3a5b4",
-    "geosite/xai": "a2f0b854f780d17cbfde418f39e49e9770203aaa65bb3ee49691a4e98407c444",
-    "geosite/youtube": "d84abbe27a7acddbe1b01138845f73dea54e97203caff143fa92ea99e5e788fa"
+    "geosite/twitter": "19b75e8e4e1ab03d4cfb3acf69fcb7c4def7a2eb915cfd16e1acd69ee5dbb91e",
+    "geosite/x": "5fa22dfb3af9e5f1fcb0c36da3d965aa97cb20605c6ad7895ee4e4952adee6e5",
+    "geosite/xai": "a699e91a0433943e93573ea696856ab11c28b9785b62895f1ab48fc2b112ff13",
+    "geosite/youtube": "f49ac374f30def59e3265156447309953b8bae7a25ae9694eafeec434f85b9b1"
   }
 }
