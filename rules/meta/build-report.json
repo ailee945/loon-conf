@@ -2,8 +2,8 @@
   "upstream_base": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/",
   "rules": {
     "Gemini": {
-      "raw_count": 58,
-      "final_count": 58,
+      "raw_count": 61,
+      "final_count": 61,
       "deduplicated": 0
     },
     "Claude": {
@@ -37,13 +37,13 @@
       "deduplicated": 1
     },
     "AI": {
-      "raw_count": 250,
-      "final_count": 250,
+      "raw_count": 253,
+      "final_count": 253,
       "deduplicated": 0
     },
     "Google": {
-      "raw_count": 968,
-      "final_count": 851,
+      "raw_count": 969,
+      "final_count": 852,
       "deduplicated": 117
     },
     "AppleCN": {
@@ -62,8 +62,8 @@
       "deduplicated": 0
     },
     "Crypto": {
-      "raw_count": 247,
-      "final_count": 247,
+      "raw_count": 248,
+      "final_count": 248,
       "deduplicated": 0
     },
     "PayPal": {
@@ -109,10 +109,10 @@
     "geosite/apple-cn": "007806f3dae22353ae4c45cf1b5d3291499ad21a520df8157e5226f6e99caa2f",
     "geosite/apple-intelligence": "3f01d5c8bff62b69e0ea0cae5b96c98bf004bf0a27afe0772a612f5644a61592",
     "geosite/apple@cn": "5d1835fe2821fcd73f8eb8402c0e834377b812ab982d3cbc1ee74dd009cb8832",
-    "geosite/category-ai-!cn": "73a8ffebde93660a0f39623ccb7226001ea90637c7e20899a811126c7ee0534a",
-    "geosite/category-cryptocurrency": "2d16238a220c25c56cb0a5567faca82f0a05c229277728297f64a40c587cc49f",
-    "geosite/google": "7f3fd141568cb1e84844a7bfd2b449aa8751ad090f600be9457da54758038368",
-    "geosite/google-gemini": "eaf1ee894e230e05c8a4287a667364b8aba5c6985a84b754486ca73e6c7664cb",
+    "geosite/category-ai-!cn": "ac3d120373edd73fcb90e49b564b7e8038d1ccbe32f51232c3d277e505f9d253",
+    "geosite/category-cryptocurrency": "ca1f391c7ca8c15306bf73b7d9a44e2696b5e03b5df091d655c6c2eba9f5b347",
+    "geosite/google": "c3c577777aedf0948e0d3b737f771e4c34df8c242f66f75f819b718858ab5f8e",
+    "geosite/google-gemini": "bb7fed38606b00fbdd305cf6aec591efa9674dabef594ea591d8c7eca461f866",
     "geosite/meta": "ed1b8ec7c884cbe39695150de198f50afc7862ad8112458313f94c268816bfbd",
     "geosite/ookla-speedtest": "945e2a003086fdbe829770c25b7dca7a7e40492ac54f287f0e11a7a4f7fe0188",
     "geosite/openai": "6b1c73476cb00e9b972818cbb0d435bba623e0743f06066153a1e976d6c1444c",

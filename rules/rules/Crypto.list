@@ -1,6 +1,6 @@
 # Rule: Crypto
 # Upstream: geosite/category-cryptocurrency
-# Count: 247
+# Count: 248
 # Local additions: overrides/Crypto.list
 DOMAIN-SUFFIX,1inch.io
 DOMAIN-SUFFIX,aave.com
@@ -23,6 +23,7 @@ DOMAIN-SUFFIX,binance.us
 DOMAIN-SUFFIX,binance.vision
 DOMAIN-SUFFIX,binanceapi.com
 DOMAIN-SUFFIX,binancecnt.com
+DOMAIN-SUFFIX,binancefuture.com
 DOMAIN-SUFFIX,binanceru.net
 DOMAIN-SUFFIX,binancezh.be
 DOMAIN-SUFFIX,binancezh.biz
