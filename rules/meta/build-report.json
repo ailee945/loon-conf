@@ -2,8 +2,8 @@
   "upstream_base": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/",
   "rules": {
     "Gemini": {
-      "raw_count": 61,
-      "final_count": 61,
+      "raw_count": 63,
+      "final_count": 63,
       "deduplicated": 0
     },
     "Claude": {
@@ -27,28 +27,28 @@
       "deduplicated": 4
     },
     "X": {
-      "raw_count": 72,
-      "final_count": 48,
-      "deduplicated": 24
+      "raw_count": 74,
+      "final_count": 49,
+      "deduplicated": 25
     },
     "YouTube": {
-      "raw_count": 179,
-      "final_count": 178,
+      "raw_count": 194,
+      "final_count": 193,
       "deduplicated": 1
     },
     "AI": {
-      "raw_count": 253,
-      "final_count": 253,
+      "raw_count": 255,
+      "final_count": 255,
       "deduplicated": 0
     },
     "Google": {
-      "raw_count": 969,
-      "final_count": 852,
+      "raw_count": 983,
+      "final_count": 866,
       "deduplicated": 117
     },
     "AppleCN": {
-      "raw_count": 469,
-      "final_count": 306,
+      "raw_count": 470,
+      "final_count": 307,
       "deduplicated": 163
     },
     "AppleProxy": {
@@ -57,8 +57,8 @@
       "deduplicated": 7
     },
     "Telegram": {
-      "raw_count": 33,
-      "final_count": 33,
+      "raw_count": 34,
+      "final_count": 34,
       "deduplicated": 0
     },
     "Crypto": {
@@ -105,22 +105,22 @@
     "geoip/telegram": "b0a0a5a4280f2c713a26bf1763317be5aefeda02e4e78dab7c2efbda02663181",
     "geoip/twitter": "13a7b4a699cc3f054eab729038298fefd832c2659cadba58aba16d48e6e4b184",
     "geosite/anthropic": "30b6815eb5dfd7e6af11933a8612537a110a72cf5e0b281864ef73b88d93ee9d",
-    "geosite/apple": "00129455f5fd9055fea7e7f2d6b6fa2b851a00640b560b44e95400dec2c2219b",
+    "geosite/apple": "286d00f68035354a76da493fd72ab2c4ac7470cb98fc27684657224036306a8a",
     "geosite/apple-cn": "007806f3dae22353ae4c45cf1b5d3291499ad21a520df8157e5226f6e99caa2f",
     "geosite/apple-intelligence": "3f01d5c8bff62b69e0ea0cae5b96c98bf004bf0a27afe0772a612f5644a61592",
-    "geosite/apple@cn": "5d1835fe2821fcd73f8eb8402c0e834377b812ab982d3cbc1ee74dd009cb8832",
-    "geosite/category-ai-!cn": "ac3d120373edd73fcb90e49b564b7e8038d1ccbe32f51232c3d277e505f9d253",
+    "geosite/apple@cn": "5de470d3b21354d93fd8f598fb0fec31f4d4858573b185f0c6ab12047255f3d2",
+    "geosite/category-ai-!cn": "69eca5fac6f8c92fe1e5479b5ca717e4b20862ff7193ec8e2442360473c6ada4",
     "geosite/category-cryptocurrency": "ca1f391c7ca8c15306bf73b7d9a44e2696b5e03b5df091d655c6c2eba9f5b347",
-    "geosite/google": "c3c577777aedf0948e0d3b737f771e4c34df8c242f66f75f819b718858ab5f8e",
-    "geosite/google-gemini": "bb7fed38606b00fbdd305cf6aec591efa9674dabef594ea591d8c7eca461f866",
+    "geosite/google": "021147bf42111edd2b2b6b8c8b501475dde58de8c419dcf19874176b44ffa6f0",
+    "geosite/google-gemini": "aecfa830cdac7d3f936c1673f87ae8c7facdb18216cebadd3001e427895a0136",
     "geosite/meta": "ed1b8ec7c884cbe39695150de198f50afc7862ad8112458313f94c268816bfbd",
     "geosite/ookla-speedtest": "945e2a003086fdbe829770c25b7dca7a7e40492ac54f287f0e11a7a4f7fe0188",
     "geosite/openai": "6b1c73476cb00e9b972818cbb0d435bba623e0743f06066153a1e976d6c1444c",
     "geosite/paypal": "852680ac539ee418942dbda1d9a4a2bdaa81c12ffc7d445ed785a5cba757bb07",
-    "geosite/telegram": "2448b2699519cd258b10232fcacd01e89b7db04c8ce7fc860a4962518370a329",
-    "geosite/twitter": "19b75e8e4e1ab03d4cfb3acf69fcb7c4def7a2eb915cfd16e1acd69ee5dbb91e",
-    "geosite/x": "5fa22dfb3af9e5f1fcb0c36da3d965aa97cb20605c6ad7895ee4e4952adee6e5",
+    "geosite/telegram": "88a543b8d6a68db65f5afb0f6f792eaf4f8441486c17cdf2ef284f3231d09343",
+    "geosite/twitter": "b1c82017edf53681ca1dbdb2f1e4b8142b051822a138fc7ea4b29403668995b6",
+    "geosite/x": "161154c7f8f80291fe03b342162901d4daa9495b2840cf249513eaad3b2a0bb3",
     "geosite/xai": "a699e91a0433943e93573ea696856ab11c28b9785b62895f1ab48fc2b112ff13",
-    "geosite/youtube": "f49ac374f30def59e3265156447309953b8bae7a25ae9694eafeec434f85b9b1"
+    "geosite/youtube": "e3769fa6de58b061f60aa28ee3d216ef3d5e4ec8b1e9732338e934bf352cb3ec"
   }
 }
