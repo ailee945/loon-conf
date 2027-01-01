@@ -22,8 +22,8 @@
       "deduplicated": 0
     },
     "Meta": {
-      "raw_count": 681,
-      "final_count": 677,
+      "raw_count": 680,
+      "final_count": 676,
       "deduplicated": 4
     },
     "X": {
@@ -37,13 +37,13 @@
       "deduplicated": 1
     },
     "AI": {
-      "raw_count": 256,
-      "final_count": 256,
+      "raw_count": 257,
+      "final_count": 257,
       "deduplicated": 0
     },
     "Google": {
-      "raw_count": 984,
-      "final_count": 867,
+      "raw_count": 986,
+      "final_count": 869,
       "deduplicated": 117
     },
     "AppleCN": {
@@ -101,7 +101,7 @@
     "geosite/ookla-speedtest": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/ookla-speedtest.list"
   },
   "upstream_sha256": {
-    "geoip/facebook": "172d54017d9d724bebee4ef5d03aed5e7cfe9f6235103e908fc2cdd36c77f4f0",
+    "geoip/facebook": "3a89e0faee632b279cfbddd5ac8d2f212bf41a5eff6ccee5eafb7fb765db7551",
     "geoip/telegram": "b0a0a5a4280f2c713a26bf1763317be5aefeda02e4e78dab7c2efbda02663181",
     "geoip/twitter": "13a7b4a699cc3f054eab729038298fefd832c2659cadba58aba16d48e6e4b184",
     "geosite/anthropic": "30b6815eb5dfd7e6af11933a8612537a110a72cf5e0b281864ef73b88d93ee9d",
@@ -109,9 +109,9 @@
     "geosite/apple-cn": "007806f3dae22353ae4c45cf1b5d3291499ad21a520df8157e5226f6e99caa2f",
     "geosite/apple-intelligence": "3f01d5c8bff62b69e0ea0cae5b96c98bf004bf0a27afe0772a612f5644a61592",
     "geosite/apple@cn": "5de470d3b21354d93fd8f598fb0fec31f4d4858573b185f0c6ab12047255f3d2",
-    "geosite/category-ai-!cn": "558b9c56b1099edf8734346dbae2ee9ec83902124d0cd51c29108687be1de27d",
+    "geosite/category-ai-!cn": "be66b270dec601e9bd2c2a9340156de071f3318e4e5e0d9a012e334a894107dc",
     "geosite/category-cryptocurrency": "0831fb90addd922c31d2c64a5f1c27c045dc362fef5b683c9bf600ff9b41fa46",
-    "geosite/google": "fef44649a288122eb465133719baaba3d2c0c03b83b79e3a046f026c69d85bf2",
+    "geosite/google": "de20fff385c0abd6976f2fbb1732b720ab7c7c75e78a497768e66cc36ba9bab7",
     "geosite/google-gemini": "239dd592cc6b1828a7e775b58988471b7ed59b9b43a0c24ca81ca1c1b402e16f",
     "geosite/meta": "ed1b8ec7c884cbe39695150de198f50afc7862ad8112458313f94c268816bfbd",
     "geosite/ookla-speedtest": "945e2a003086fdbe829770c25b7dca7a7e40492ac54f287f0e11a7a4f7fe0188",
